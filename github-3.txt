@@ -1,0 +1,13 @@
+<html>
+<head>
+    <title>MY WEBPAGE</title>
+</head>
+<body>
+    <h2>STUDENT-PORTAL-DEMO</h2>
+    NAME:<br><input type="text"><br>
+    PHONE NO:<br><input type="text"><br>
+    <h4> student ADDRESS:</h4>
+    <textarea name="comment" rows="5" colos="6"></textarea><br>
+    <input type="SUBMIT">
+</body>
+</html>
